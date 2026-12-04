@@ -1,6 +1,6 @@
 # 🛠️ Mini Compiler
 
-A small compiler that walks a one-line variable declaration through the classic compiler phases. Written for a university compiler course as a two-student project. It exists in two versions: a C# console version and a Python notebook version that goes further, up to code generation.
+A small compiler that walks a one-line variable declaration through the classic compiler phases. Written for a university compiler course. It exists in two versions: a C# console version and a Python notebook version that goes further, up to code generation.
 
 Example input: `int a = 5 + 5`
 
