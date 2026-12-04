@@ -17,6 +17,7 @@ Example input: `int a = 5 + 5`
 |------|-------------|
 | `csharp/Program.cs` | Extended C# compiler. Statements with `+ - * /` and parentheses, `int`, `float` and `string` types, variables used inside expressions, redeclaration and undeclared variable errors, type mismatch and division by zero errors, an interactive prompt and a built-in demo. |
 | `csharp/original/CompilerAnalysis.csx` | The original course version (declaration with `+` only). |
+| `python/compiler.py` | Runnable command-line version of the full pipeline. Precedence-aware expression parsing (shunting-yard), parentheses, `int`, `float` and `string`, type and undeclared variable checks, redeclaration and division by zero errors, three-address code, constant folding and register-style assembly output. Run it with `--demo` or type statements interactively. |
 | `python/compiler_full.ipynb` | The full notebook: all phases, parse tree drawing, optimization, Python and assembly output. |
 | `python/compiler_basic.ipynb` | The earlier, smaller notebook (lexer, parser, semantic check, intermediate code). |
 | `docs/` | Parse tree images, a Graphviz `.dot` file for `x = 5 + 3 * 2`, and the output of the original C# version. |
@@ -25,7 +26,17 @@ Example input: `int a = 5 + 5`
 
 C# (.NET): create a console project, replace `Program.cs` with `csharp/Program.cs`, then `dotnet run`. Type a statement such as `int x = 5 + 80;`, or press Enter on an empty line to run the demo.
 
-Python: open `python/compiler_full.ipynb` in Jupyter or Google Colab and run all cells. The parse tree cell needs `anytree`, `matplotlib` and `networkx`.
+Python script: `python3 python/compiler.py --demo` runs a built-in demo, `python3 python/compiler.py` takes statements such as `int x = 5 + 80;` interactively. No packages needed.
+
+Python notebook: open `python/compiler_full.ipynb` in Jupyter or Google Colab and run all cells. The parse tree cell needs `anytree`, `matplotlib` and `networkx`.
+
+## 🎬 Python compiler demo
+
+![Compiler demo](docs/compiler_demo.gif)
+
+![Compiler output](docs/compiler_run.png)
+
+Captured from a real run of `python/compiler.py --demo`. The console text was rendered into the images above.
 
 ## 🌳 Parse tree
 
