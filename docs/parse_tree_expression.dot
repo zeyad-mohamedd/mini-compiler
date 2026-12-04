@@ -1,0 +1,25 @@
+digraph tree {
+    "Program";
+    "Declaration";
+    "Type: int";
+    "Variable: x";
+    "Assignment";
+    "Operator: =";
+    "Expression";
+    "Operator: +";
+    "Number: 5";
+    "Operator: *";
+    "Number: 3";
+    "Number: 2";
+    "Program" -> "Declaration";
+    "Declaration" -> "Type: int";
+    "Declaration" -> "Variable: x";
+    "Declaration" -> "Assignment";
+    "Assignment" -> "Operator: =";
+    "Assignment" -> "Expression";
+    "Expression" -> "Operator: +";
+    "Operator: +" -> "Number: 5";
+    "Operator: +" -> "Operator: *";
+    "Operator: *" -> "Number: 3";
+    "Operator: *" -> "Number: 2";
+}
